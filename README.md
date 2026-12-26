@@ -104,8 +104,6 @@ the reported results come from the last two scripts.
 - Sitting and standing look alike to a waist sensor and are sometimes confused.
 - Transitions are short and rare, and less reliable than the other classes.
 - There is no "unknown" class: any movement is assigned to one of the 12.
-- Accuracy with real phone use has not been measured. The test scores come from the dataset.
-- Not for medical or safety use.
 
 ## Data and acknowledgements
 

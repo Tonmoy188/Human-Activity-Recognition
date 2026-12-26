@@ -45,16 +45,6 @@ Google Chrome on Android.
 
 Keep the screen on. **Stop** ends the recording and **Export CSV** saves it.
 
-## Deploy to Streamlit Community Cloud
-
-1. Push this repository to GitHub.
-2. Sign in at https://share.streamlit.io with GitHub and choose **Create app**.
-3. Select the repository, branch `main`, main file `app.py`.
-4. Under **Advanced settings**, choose Python 3.12.
-5. Press **Deploy**.
-
-Dependencies come from `requirements.txt` and settings from `.streamlit/config.toml`.
-No secrets are needed.
 
 ## Models and results
 

@@ -1,5 +1,8 @@
 # Human Activity and Posture Recognition Using Machine Learning
 
+## 🚀 Live Demo
+[Click here to try the live demo](https://human-activity-recognition-wz3aaeyfbgcg2dcyejdvh5.streamlit.app/)
+
 CSE 466.1 project, Department of Computer Science and Engineering, East Delta University.
 Team: Boyshaki Dutta Nisha and Tonmoy Bhowmik.
 
@@ -112,4 +115,3 @@ The dataset is not included. Its terms require this citation and prohibit commer
 > J.-L. Reyes-Ortiz, L. Oneto, A. Sama, X. Parra, D. Anguita. Transition-Aware Human Activity
 > Recognition Using Smartphones. Neurocomputing, Springer, 2015.
 
-Parts of the code and documentation were written with AI assistance (Claude).

@@ -1,0 +1,19 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Dataset (283 MB; download it from UCI, see README)
+data/
+
+# Local files that do not belong in the project
+outputs/
+backup_before_stage4/
+stage*_*/
+*.zip
+*.log
+sensor_recording_*.csv
+predictions*.csv
+.streamlit/secrets.toml
+.vscode/
+.kilocode/

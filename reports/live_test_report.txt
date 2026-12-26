@@ -1,0 +1,36 @@
+Selected by CV: LogisticRegression C=0.1
+Test macro F1: 0.8472
+Test accuracy: 0.9007
+
+                    precision    recall  f1-score   support
+
+           WALKING      0.942     0.948     0.945       496
+  WALKING_UPSTAIRS      0.976     0.932     0.953       471
+WALKING_DOWNSTAIRS      0.929     0.971     0.950       420
+           SITTING      0.835     0.817     0.826       508
+          STANDING      0.804     0.854     0.828       556
+            LAYING      0.994     0.947     0.970       545
+      STAND_TO_SIT      0.913     0.913     0.913        23
+      SIT_TO_STAND      1.000     1.000     1.000        10
+        SIT_TO_LIE      0.692     0.844     0.761        32
+        LIE_TO_SIT      0.667     0.720     0.692        25
+      STAND_TO_LIE      0.739     0.694     0.716        49
+      LIE_TO_STAND      0.682     0.556     0.612        27
+
+          accuracy                          0.901      3162
+         macro avg      0.848     0.850     0.847      3162
+      weighted avg      0.903     0.901     0.901      3162
+
+Confusion matrix (rows true, columns predicted, classes 1 to 12):
+[[470   2  24   0   0   0   0   0   0   0   0   0]
+ [ 24 439   7   0   0   0   1   0   0   0   0   0]
+ [  5   7 408   0   0   0   0   0   0   0   0   0]
+ [  0   1   0 415  87   3   0   0   0   0   2   0]
+ [  0   1   0  79 475   0   0   0   0   0   1   0]
+ [  0   0   0   0  28 516   1   0   0   0   0   0]
+ [  0   0   0   1   1   0  21   0   0   0   0   0]
+ [  0   0   0   0   0   0   0  10   0   0   0   0]
+ [  0   0   0   0   0   0   0   0  27   0   5   0]
+ [  0   0   0   0   0   0   0   0   0  18   0   7]
+ [  0   0   0   2   0   0   0   0  12   1  34   0]
+ [  0   0   0   0   0   0   0   0   0   8   4  15]]

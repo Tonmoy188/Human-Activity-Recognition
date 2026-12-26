@@ -1,0 +1,5 @@
+model,setting,macro_f1,accuracy
+Dummy,majority,0.0249,0.1758
+Logistic Regression,C=0.1,0.8352,0.9339
+RBF SVM,C=10,0.8661,0.9424
+Random Forest,min_samples_leaf=3,0.8352,0.9156
